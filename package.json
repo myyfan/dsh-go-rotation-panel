@@ -1,0 +1,62 @@
+{
+  "name": "dsh-go-rotation-panel",
+  "version": "0.1.0",
+  "description": "A dsh-go native panel for dsh-model-rotation: view the active preset and chain, and switch presets from the phone UI.",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "dsh-plugin",
+    "deepseek-harness",
+    "model-rotation",
+    "native-ui"
+  ],
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "模型轮巡",
+      "en": "Model rotation"
+    },
+    "icon": "model",
+    "contributes": {
+      "panels": [
+        {
+          "id": "rotation",
+          "title": {
+            "zh": "模型轮巡",
+            "en": "Model rotation"
+          },
+          "icon": "model",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        }
+      ]
+    }
+  },
+  "peerDependencies": {
+    "dsh-model-rotation": ">=0.8.0"
+  },
+  "peerDependenciesMeta": {
+    "dsh-model-rotation": {
+      "optional": true
+    }
+  }
+}
