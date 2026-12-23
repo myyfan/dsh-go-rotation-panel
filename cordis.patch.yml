@@ -1,0 +1,5 @@
+# dsh-go native panel for dsh-model-rotation.
+# Install: dsh plugin --profile web add github:<you>/<repo>
+- insert:
+    - id: rotation-panel
+      name: 'dsh-go-rotation-panel'
