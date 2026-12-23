@@ -1,8 +1,6 @@
 # dsh-go native panel for dsh-model-rotation.
 # Install: dsh plugin --profile web add github:myyfan/dsh-go-rotation-panel
-- id: rotation-panel
-  name: dsh-go-rotation-panel
-  config:
-    showModelChain: true
-    maxChainRows: 12
-    maxPresets: 10
+# NOTE: a bundle patch must INSERT the entry; the profile patch overrides its config.
+- insert:
+    - id: rotation-panel
+      name: 'dsh-go-rotation-panel'
