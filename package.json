@@ -1,7 +1,7 @@
 {
   "name": "dsh-go-rotation-panel",
-  "version": "0.1.0",
-  "description": "A dsh-go native panel for dsh-model-rotation: view the active preset and chain, and switch presets from the phone UI.",
+  "version": "0.2.0",
+  "description": "dsh-go native panel for dsh-model-rotation: view the active preset and chain, switch presets, and self-update from GitHub.",
   "type": "module",
   "main": "lib/index.js",
   "license": "MIT",
