@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-rotation-panel",
-  "version": "0.7.4",
+  "version": "0.7.5",
   "description": "A native dsh-go panel for dsh-model-rotation: tabbed UI to inspect the chain, switch/manage presets, reorder steps, change reasoning effort, add models, and self-update.",
   "type": "module",
   "main": "lib/index.js",
